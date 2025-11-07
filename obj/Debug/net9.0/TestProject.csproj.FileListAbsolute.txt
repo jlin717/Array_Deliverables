@@ -1,0 +1,15 @@
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\bin\Debug\net9.0\TestProject.exe
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\bin\Debug\net9.0\TestProject.deps.json
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\bin\Debug\net9.0\TestProject.runtimeconfig.json
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\bin\Debug\net9.0\TestProject.dll
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\bin\Debug\net9.0\TestProject.pdb
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.AssemblyInfoInputs.cache
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.AssemblyInfo.cs
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.csproj.CoreCompileInputs.cache
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.dll
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\refint\TestProject.dll
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.pdb
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.genruntimeconfig.cache
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\ref\TestProject.dll
+C:\Users\Jessica L\Projects\Array_Deliverables\CsharpProjects\TestProject\obj\Debug\net9.0\TestProject.sourcelink.json
